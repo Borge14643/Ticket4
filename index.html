@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Rules Engine</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <form>
+        <h1>Shipping Rules</h1>
+        <label for="Wheight">Enter the wheight</label>
+        <input  id="wheight" type="number" placeholder="kg">
+
+        <label for="destination">Is international?</label>
+        <select name="destination" id="isInternational">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+
+        <label for="urgent">Is urgent?</label>
+        <select name="urgent" id="isUrgent">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+
+        <button type="button" onclick="shippingType()">Verify</button>
+
+        <p id="shippingType"></p>
+    </form>
+    
+
+    <script src="js/index.js"></script>
+</body>
+</html>
